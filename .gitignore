@@ -26,3 +26,9 @@ htmlcov/
 
 # Documentation build
 docs/_build/
+
+# Working notes and prototypes; only the canonical design docs in notes/ are tracked
+notes/*
+!notes/PACKAGE_MAINTAINER_SPEC.md
+!notes/spec_forecast_backtest_system_v1.md
+scratchpad/
